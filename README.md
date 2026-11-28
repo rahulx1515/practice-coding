@@ -168,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/rahulx1515/practice-coding/tree/master/0098-validate-binary-search-tree) |
+| [0099-recover-binary-search-tree](https://github.com/rahulx1515/practice-coding/tree/master/0099-recover-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/rahulx1515/practice-coding/tree/master/0101-symmetric-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rahulx1515/practice-coding/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/rahulx1515/practice-coding/tree/master/0450-delete-node-in-a-bst) |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/rahulx1515/practice-coding/tree/master/0035-search-insert-position) |
 | [0098-validate-binary-search-tree](https://github.com/rahulx1515/practice-coding/tree/master/0098-validate-binary-search-tree) |
+| [0099-recover-binary-search-tree](https://github.com/rahulx1515/practice-coding/tree/master/0099-recover-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rahulx1515/practice-coding/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0162-find-peak-element](https://github.com/rahulx1515/practice-coding/tree/master/0162-find-peak-element) |
 | [0450-delete-node-in-a-bst](https://github.com/rahulx1515/practice-coding/tree/master/0450-delete-node-in-a-bst) |
@@ -203,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/rahulx1515/practice-coding/tree/master/0098-validate-binary-search-tree) |
+| [0099-recover-binary-search-tree](https://github.com/rahulx1515/practice-coding/tree/master/0099-recover-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/rahulx1515/practice-coding/tree/master/0101-symmetric-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rahulx1515/practice-coding/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/rahulx1515/practice-coding/tree/master/0450-delete-node-in-a-bst) |
@@ -218,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/rahulx1515/practice-coding/tree/master/0098-validate-binary-search-tree) |
+| [0099-recover-binary-search-tree](https://github.com/rahulx1515/practice-coding/tree/master/0099-recover-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/rahulx1515/practice-coding/tree/master/0101-symmetric-tree) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/rahulx1515/practice-coding/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0538-convert-bst-to-greater-tree](https://github.com/rahulx1515/practice-coding/tree/master/0538-convert-bst-to-greater-tree) |
